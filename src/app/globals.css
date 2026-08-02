@@ -562,6 +562,11 @@ body {
 .repo-card:hover {
   background: var(--surface2);
 }
+/* A lone card on the final row would leave a bare slab of grid background
+   showing through, so stretch it across the row instead. */
+.repo-card:last-child:nth-child(3n + 1) {
+  grid-column: 1 / -1;
+}
 .repo-head {
   display: flex;
   align-items: center;
@@ -973,6 +978,12 @@ body {
   }
   .repo-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+  .repo-card:last-child:nth-child(3n + 1) {
+    grid-column: auto;
+  }
+  .repo-card:last-child:nth-child(2n + 1) {
+    grid-column: 1 / -1;
   }
 }
 

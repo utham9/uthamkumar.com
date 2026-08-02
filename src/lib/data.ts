@@ -96,6 +96,13 @@ export const projects = [
 // Source of truth is github.com/utham9 — refresh this list when repos are added.
 export const repos = [
   {
+    name: "self-healing",
+    lang: "Python · FastAPI",
+    body: "Self-healing locator API — returns one locator proven to resolve to exactly one node. The LLM never sees the page source and never writes a selector; it answers a single index question. Web, Android, iOS, React Native and shadow DOM.",
+    stack: ["Python", "FastAPI", "LiteLLM", "Appium"],
+    url: "https://github.com/utham9/self-healing",
+  },
+  {
     name: "uthamkumar.com",
     lang: "TypeScript · Next.js",
     body: "This site. Cyber-constructivist portfolio and résumé — App Router, Tailwind v4, statically generated blog and an interactive contact terminal.",

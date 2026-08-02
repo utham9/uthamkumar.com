@@ -7,7 +7,7 @@ import { blogPosts } from "@/lib/blog";
 export const metadata: Metadata = {
   title: "Brainwaves",
   description:
-    "Brainwaves — long-form notes on agentic quality by Utham Kumar: agentifying the SDLC, RAG for QA and scaling AI testing across engineering teams.",
+    "Brainwaves — long-form notes on agentic quality by Utham Kumar: self-healing locators, agentifying the SDLC, RAG for QA and scaling AI testing across engineering teams.",
   alternates: { canonical: "/brainwaves" },
 };
 
