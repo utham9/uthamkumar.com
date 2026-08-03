@@ -3,8 +3,12 @@
 // TODO: the remaining three are sample essays wired end-to-end so the section is
 // fully functional. Replace their body copy with Utham's final published essays.
 
+// A paragraph's `links` turn substrings of its own `text` into anchors. Each
+// `text` must appear verbatim in the paragraph; anything unmatched is ignored.
+export type InlineLink = { text: string; href: string };
+
 export type PostBlock =
-  | { type: "p"; text: string }
+  | { type: "p"; text: string; links?: InlineLink[] }
   | { type: "h"; text: string }
   | { type: "code"; file: string; code: string };
 
@@ -125,6 +129,12 @@ export const blogPosts: Post[] = [
       {
         type: "p",
         text: "The code is on GitHub at github.com/utham9/self-healing — FastAPI, provider-agnostic through LiteLLM, and the mutation harness that keeps the heal rate honest.",
+        links: [
+          {
+            text: "github.com/utham9/self-healing",
+            href: "https://github.com/utham9/self-healing",
+          },
+        ],
       },
     ],
   },
