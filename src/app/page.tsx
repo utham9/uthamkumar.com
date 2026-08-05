@@ -39,7 +39,15 @@ export default function HomePage() {
           </div>
         </div>
         {/* Wired to the résumé committed in /public. TODO: swap for the final export. */}
-        <a className="btn-cta" href={site.resumePdf} download>
+        {/* `download` saves the file where honoured; target keeps browsers that
+            ignore it (in-app/embedded webviews) from replacing the page. */}
+        <a
+          className="btn-cta"
+          href={site.resumePdf}
+          download
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           DOWNLOAD ↓
         </a>
       </div>
