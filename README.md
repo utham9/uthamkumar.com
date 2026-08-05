@@ -35,13 +35,12 @@ src/
 │   ├── experience/page.tsx # 03 Experience  — /experience
 │   ├── skills/page.tsx     # 04 Skills      — /skills
 │   ├── brainwaves/page.tsx # 05 Brainwaves  — /brainwaves
-│   ├── syndicate/page.tsx  # 06 Syndicate   — /syndicate
-│   └── contact/page.tsx    # 07 Contact     — /contact
+│   └── contact/page.tsx    # 06 Contact     — /contact  (absorbed the old /syndicate)
 ├── components/
 │   ├── LeftRail.tsx        # Persistent nav matrix; active state via usePathname()  (client)
 │   ├── Screen.tsx          # Per-screen wrapper: padding + fadeUp + command breadcrumb
 │   ├── CopyCodeBlock.tsx   # Brainwaves code panel w/ "✓ copied" button (1.6s)      (client)
-│   └── ContactTerminal.tsx # Working terminal: help/contact/social/book/clear       (client)
+│   └── ContactTerminal.tsx # Terminal: help/contact/social/resume/book/clear        (client)
 └── lib/
     ├── site.ts             # Profile/contact constants + link URLs (single source)
     └── data.ts             # All page content (stats, projects, experience, skills, …)
@@ -77,13 +76,18 @@ Search the codebase for `TODO:` to find each in context.
 1. **Résumé PDF** — currently wired to `Utham_Kumar_NS_GenAI_AgenticSDLC.pdf`
    (copied to `public/uthamkumar-resume.pdf`). Swap for the final export when
    supplied. → `src/lib/site.ts`, `src/app/page.tsx`
-2. **Topmate & Freelancer URLs** — placeholders (`topmate.io`, `freelancer.com`).
-   Replace with exact profile URLs. → `src/lib/site.ts`
-3. **Real testimonials** — Syndicate endorsements are placeholder quotes.
-   → `src/lib/data.ts` (`testimonials`)
-4. **Real blog essays** — Brainwaves posts are placeholders; row links point at
-   `#`. Wire to published essays. → `src/lib/data.ts` (`posts`), `src/app/brainwaves/page.tsx`
-5. **Current employer name is intentionally withheld** — shown as
+2. **Real blog essays** — `self-healing-locators` is a real write-up; the other
+   three are samples wired end-to-end. Replace their body copy.
+   → `src/lib/blog.ts`
+3. **Current employer name is intentionally withheld** — shown as
    "A leading retail bank (current)". Keep it hidden unless Utham says otherwise.
    → `src/lib/data.ts` (`experience[0].org`)
-```
+
+## Notes
+
+- **`/syndicate` was merged into `/contact`.** It had become a strict subset of
+  the contact terminal once the placeholder testimonials and dead Topmate /
+  Freelancer links were removed. The old URL 301s to `/contact`
+  (`next.config.mjs`) because it is already in Google's index.
+- **Repo cards on `/projects`** are generated from `repos` in `src/lib/data.ts`.
+  Refresh that list when public repos are added to github.com/utham9.

@@ -11,8 +11,7 @@ export const nav: NavItem[] = [
   { id: "experience", label: "Experience", idx: "03", href: "/experience" },
   { id: "skills", label: "Skills", idx: "04", href: "/skills" },
   { id: "brainwaves", label: "Brainwaves", idx: "05", href: "/brainwaves" },
-  { id: "syndicate", label: "Syndicate", idx: "06", href: "/syndicate" },
-  { id: "contact", label: "Contact", idx: "07", href: "/contact" },
+  { id: "contact", label: "Contact", idx: "06", href: "/contact" },
 ];
 
 // ---- Home ----

@@ -1,5 +1,5 @@
 // Central profile / contact constants (résumé-derived, static).
-// Single source of truth for links used across the terminal, syndicate and footer.
+// Single source of truth for links used across the terminal, contact and footer.
 
 export const site = {
   name: "Utham Kumar N S",

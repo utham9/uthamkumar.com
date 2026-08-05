@@ -85,7 +85,7 @@ export function ContactTerminal() {
   };
 
   return (
-    <section className="screen">
+    <>
       <div className="terminal">
         <div className="term-bar">
           <span className="term-btn" aria-hidden />
@@ -127,7 +127,9 @@ export function ContactTerminal() {
           </form>
         </div>
       </div>
-      <div className="term-hint">TRY: help · contact · social · book · clear</div>
-    </section>
+      <div className="term-hint">
+        TRY: help · contact · social · resume · book · clear
+      </div>
+    </>
   );
 }

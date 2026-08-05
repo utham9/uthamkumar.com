@@ -829,7 +829,8 @@ body {
 }
 
 /* ============================================================
-   06 — SYNDICATE
+   06 — CONTACT: direct_lines link grid
+   (was the Syndicate screen; merged into Contact)
    ============================================================ */
 .linkcard {
   text-decoration: none;
@@ -874,12 +875,13 @@ body {
   color: var(--muted);
   margin: 0;
 }
-.placeholder-flag {
-  color: var(--border);
+/* Section heading that follows a block of content rather than opening one. */
+.h-sub--spaced {
+  margin-top: 48px;
 }
 
 /* ============================================================
-   07 — CONTACT (terminal)
+   06 — CONTACT (terminal)
    ============================================================ */
 .terminal {
   border: 1px solid var(--border);

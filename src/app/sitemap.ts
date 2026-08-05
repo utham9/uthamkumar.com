@@ -11,7 +11,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/experience",
     "/skills",
     "/brainwaves",
-    "/syndicate",
     "/contact",
   ].map((path) => ({
     url: `${SITE_URL}${path}`,
