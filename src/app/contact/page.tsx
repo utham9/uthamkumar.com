@@ -45,9 +45,7 @@ const links = [
 export default function ContactPage() {
   return (
     <section className="screen">
-      <ContactTerminal />
-
-      <h3 className="h-sub h-sub--spaced">// direct_lines</h3>
+      <h3 className="h-sub">// direct_lines</h3>
       <div className="grid-hair">
         {links.map((l) => (
           <a
@@ -66,6 +64,8 @@ export default function ContactPage() {
           </a>
         ))}
       </div>
+
+      <ContactTerminal />
     </section>
   );
 }

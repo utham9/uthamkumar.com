@@ -875,10 +875,6 @@ body {
   color: var(--muted);
   margin: 0;
 }
-/* Section heading that follows a block of content rather than opening one. */
-.h-sub--spaced {
-  margin-top: 48px;
-}
 
 /* ============================================================
    06 — CONTACT (terminal)
@@ -889,6 +885,8 @@ body {
   min-height: 520px;
   display: flex;
   flex-direction: column;
+  /* Sits below the direct_lines grid on /contact. */
+  margin-top: 48px;
 }
 .term-bar {
   display: flex;
