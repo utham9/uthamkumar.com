@@ -26,10 +26,8 @@ const firaCode = Fira_Code({
   display: "swap",
 });
 
-const SITE_URL = "https://uthamkumar.com";
-
 export const metadata: Metadata = {
-  metadataBase: new URL(SITE_URL),
+  metadataBase: new URL(site.url),
   title: {
     default: "Utham Kumar — Lead Architect, Quality Engineering",
     template: "%s — Utham Kumar",
@@ -48,7 +46,7 @@ export const metadata: Metadata = {
     "AI-augmented testing",
     "Hyderabad",
   ],
-  authors: [{ name: site.name, url: SITE_URL }],
+  authors: [{ name: site.name, url: site.url }],
   creator: site.name,
   publisher: site.name,
   robots: { index: true, follow: true },
@@ -57,7 +55,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
-    url: SITE_URL,
+    url: site.url,
     siteName: "Utham Kumar",
     title: "Utham Kumar — Lead Architect, Quality Engineering",
     description:
@@ -80,7 +78,7 @@ const structuredData = [
     "@type": "Person",
     name: site.name,
     alternateName: ["Utham Kumar", "Utham Kumar NS"],
-    url: SITE_URL,
+    url: site.url,
     jobTitle: "Vice President, Quality Engineering",
     description:
       "Quality Engineering leader with 14+ years architecting scalable, AI-augmented test-automation platforms.",
@@ -106,7 +104,7 @@ const structuredData = [
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "Utham Kumar",
-    url: SITE_URL,
+    url: site.url,
   },
 ];
 

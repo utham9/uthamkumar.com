@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Screen } from "@/components/Screen";
 import { blogPosts, getPost, type InlineLink } from "@/lib/blog";
+import { site } from "@/lib/site";
 
 // Splits a paragraph on each link's literal text and anchors the matches,
 // leaving the surrounding prose as plain text nodes.
@@ -81,10 +82,10 @@ export default async function PostPage({
     datePublished: post.date,
     author: {
       "@type": "Person",
-      name: "Utham Kumar N S",
-      url: "https://uthamkumar.com",
+      name: site.name,
+      url: site.url,
     },
-    mainEntityOfPage: `https://uthamkumar.com/brainwaves/${post.slug}`,
+    mainEntityOfPage: `${site.url}/brainwaves/${post.slug}`,
   };
 
   return (

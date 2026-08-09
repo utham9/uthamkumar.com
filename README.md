@@ -88,6 +88,7 @@ Search the codebase for `TODO:` to find each in context.
 - **`/syndicate` was merged into `/contact`.** It had become a strict subset of
   the contact terminal once the placeholder testimonials and dead Topmate /
   Freelancer links were removed. The old URL 301s to `/contact`
-  (`next.config.mjs`) because it is already in Google's index.
+  (`next.config.mjs`) because it is already in Google's index. It is not linked
+  from navigation or included in `sitemap.xml`.
 - **Repo cards on `/projects`** are generated from `repos` in `src/lib/data.ts`.
   Refresh that list when public repos are added to github.com/utham9.

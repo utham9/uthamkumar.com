@@ -4,6 +4,7 @@
 export const site = {
   name: "Utham Kumar N S",
   moniker: "Utham Kumar",
+  url: "https://uthamkumar.com",
   role: "// LEAD_ARCHITECT.QUALITY_ENGINEERING",
   location: "HYDERABAD · IN",
   domain: "uthamkumar.com",
