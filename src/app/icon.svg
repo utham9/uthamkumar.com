@@ -1,0 +1,16 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+  <clipPath id="fav-clip-tab"><rect x="2" y="2" width="60" height="60" rx="16" /></clipPath>
+  <radialGradient id="fav-o-tab" cx="15%" cy="90%" r="70%"><stop offset="0%" stop-color="#f57219" stop-opacity="0.34" /><stop offset="100%" stop-color="#f57219" stop-opacity="0" /></radialGradient>
+  <radialGradient id="fav-v-tab" cx="90%" cy="85%" r="70%"><stop offset="0%" stop-color="#6955dd" stop-opacity="0.36" /><stop offset="100%" stop-color="#6955dd" stop-opacity="0" /></radialGradient>
+  </defs>
+  <g clip-path="url(#fav-clip-tab)">
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#121010" />
+  <rect x="2" y="2" width="60" height="60" fill="url(#fav-o-tab)" />
+  <rect x="2" y="2" width="60" height="60" fill="url(#fav-v-tab)" />
+  </g>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="2" />
+  <path d="M 19 16 L 19 35 A 13 13 0 0 0 45 35 L 45 33" fill="none" stroke="#fafafa" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="45" cy="18" r="8.5" fill="#24512a" fill-opacity="0.7" />
+  <circle cx="45" cy="18" r="5" fill="#62b766" />
+</svg>

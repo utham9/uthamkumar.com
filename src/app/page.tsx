@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function HomePage() {
   return (
     <section className="screen hero">
-      <h1 className="hero-name">{site.name}</h1>
+      <h1 className="hero-name">Utham</h1>
 
       <p className="hero-claim">
         <span className="hero-claim-em">Forward-Deployed Engineer.</span>{" "}
