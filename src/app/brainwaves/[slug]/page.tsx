@@ -89,13 +89,13 @@ export default async function PostPage({
   };
 
   return (
-    <Screen command={`cat brainwaves/${post.slug}.md`}>
+    <Screen label="Brainwaves">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <Link href="/brainwaves" className="back-link">
-        ← cd ../brainwaves
+        ← All posts
       </Link>
 
       <div className="article-meta">

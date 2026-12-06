@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-import { Space_Grotesk, JetBrains_Mono, Fira_Code } from "next/font/google";
+import { Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
-import { LeftRail } from "@/components/LeftRail";
+import { TopNav } from "@/components/TopNav";
 import { site } from "@/lib/site";
 
-const spaceGrotesk = Space_Grotesk({
+const inter = Inter({
   subsets: ["latin"],
-  weight: ["400", "500", "700"],
+  weight: ["400", "700"],
   variable: "--font-display",
   display: "swap",
 });
@@ -19,31 +19,23 @@ const jetBrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
-const firaCode = Fira_Code({
-  subsets: ["latin"],
-  weight: ["500", "600"],
-  variable: "--font-ui",
-  display: "swap",
-});
-
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Utham Kumar — Lead Architect, Quality Engineering",
+    default: "Utham Kumar — Forward-Deployed Engineer, Agentic AI",
     template: "%s — Utham Kumar",
   },
   description:
-    "Utham Kumar N S is a Quality Engineering leader with 14+ years architecting scalable, AI-augmented test-automation platforms — LangGraph multi-agent systems, RAG agents and self-healing automation.",
+    "Utham Kumar N S is a forward-deployed engineer with 14+ years shipping production systems with business teams — LangGraph multi-agent platforms, RAG agents and LLM integrations.",
   keywords: [
     "Utham Kumar",
     "Utham Kumar N S",
-    "Quality Engineering",
-    "Test Automation",
+    "Forward-Deployed Engineer",
     "Agentic AI",
     "LangGraph",
     "RAG",
-    "Test Architect",
-    "AI-augmented testing",
+    "LLM integration",
+    "AI engineering",
     "Hyderabad",
   ],
   authors: [{ name: site.name, url: site.url }],
@@ -57,16 +49,16 @@ export const metadata: Metadata = {
     type: "website",
     url: site.url,
     siteName: "Utham Kumar",
-    title: "Utham Kumar — Lead Architect, Quality Engineering",
+    title: "Utham Kumar — Forward-Deployed Engineer, Agentic AI",
     description:
-      "Building AI-augmented, agentic quality ecosystems — LangGraph multi-agent systems, RAG agents and self-healing automation.",
+      "Shipping agentic AI into production — LangGraph multi-agent platforms, RAG agents and LLM integrations.",
     locale: "en_US",
   },
   twitter: {
     card: "summary",
-    title: "Utham Kumar — Lead Architect, Quality Engineering",
+    title: "Utham Kumar — Forward-Deployed Engineer, Agentic AI",
     description:
-      "Quality Engineering leader — agentic, AI-augmented test automation.",
+      "Forward-deployed engineer — agentic AI, shipped to production.",
   },
 };
 
@@ -79,9 +71,9 @@ const structuredData = [
     name: site.name,
     alternateName: ["Utham Kumar", "Utham Kumar NS"],
     url: site.url,
-    jobTitle: "Vice President, Quality Engineering",
+    jobTitle: "Vice President",
     description:
-      "Quality Engineering leader with 14+ years architecting scalable, AI-augmented test-automation platforms.",
+      "Forward-deployed engineer with 14+ years shipping production systems and agentic AI platforms.",
     email: `mailto:${site.email}`,
     address: {
       "@type": "PostalAddress",
@@ -90,9 +82,9 @@ const structuredData = [
     },
     sameAs: [site.linkedin, site.github],
     knowsAbout: [
-      "Quality Engineering",
-      "Test Automation",
+      "Forward-deployed engineering",
       "Agentic AI",
+      "LLM integration",
       "LangGraph",
       "RAG architectures",
       "Prompt engineering",
@@ -116,16 +108,22 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${spaceGrotesk.variable} ${jetBrainsMono.variable} ${firaCode.variable}`}
+      className={`${inter.variable} ${jetBrainsMono.variable}`}
     >
       <body>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
         />
+        <div className="glow glow-left" aria-hidden />
+        <div className="glow glow-right" aria-hidden />
         <div className="shell">
-          <LeftRail />
+          <TopNav />
           <main className="main">{children}</main>
+          <footer className="footer">
+            <span>© {new Date().getFullYear()} {site.name}</span>
+            <span>{site.domain}</span>
+          </footer>
         </div>
       </body>
     </html>

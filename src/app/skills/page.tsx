@@ -5,13 +5,13 @@ import { skillGroups } from "@/lib/data";
 export const metadata: Metadata = {
   title: "Skills",
   description:
-    "Utham Kumar's stack — GenAI/agentic AI (LangGraph, RAG, OpenAI, Gemini, Claude), test automation (Playwright, Selenium, Appium), DevOps, service virtualization and observability.",
+    "Utham Kumar's stack — GenAI/agentic AI (LangGraph, RAG, OpenAI, Gemini, Claude), browser & mobile automation (Playwright, Selenium, Appium), DevOps, service virtualization and observability.",
   alternates: { canonical: "/skills" },
 };
 
 export default function SkillsPage() {
   return (
-    <Screen command="cat stack.json">
+    <Screen label="Tools I use to ship">
       <h2 className="h-screen-title">Skills</h2>
 
       <div className="grid-hair">

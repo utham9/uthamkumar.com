@@ -5,15 +5,14 @@ export const site = {
   name: "Utham Kumar N S",
   moniker: "Utham Kumar",
   url: "https://uthamkumar.com",
-  role: "// LEAD_ARCHITECT.QUALITY_ENGINEERING",
+  role: "// FORWARD_DEPLOYED.ENGINEER",
   location: "HYDERABAD · IN",
   domain: "uthamkumar.com",
   domainLabel: "UTHAMKUMAR.COM",
-  status: "Status: Available for Q3 2026",
   bio:
-    "Quality Engineering leader with 14+ years architecting scalable test-automation platforms. " +
-    "Building AI-augmented, agentic quality ecosystems — LangGraph multi-agent systems, RAG agents " +
-    "and self-healing automation bridging raw compute and release velocity.",
+    "Forward-deployed engineer with 14+ years embedding with business teams to ship production systems. " +
+    "I take agentic AI from whiteboard to production — LangGraph multi-agent platforms, RAG agents " +
+    "and LLM integrations that move real delivery metrics.",
 
   email: "uthamkmr@gmail.com",
   phone: "+91 99729 74000",

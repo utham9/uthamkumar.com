@@ -23,7 +23,7 @@ const links = [
     name: "LinkedIn",
     handle: site.linkedinHandle,
     cta: "Connect",
-    desc: "Career history, recommendations and posts on agentic quality engineering.",
+    desc: "Career history, recommendations and posts on shipping agentic AI.",
     url: site.linkedin,
   },
   {
@@ -45,7 +45,12 @@ const links = [
 export default function ContactPage() {
   return (
     <section className="screen">
-      <h3 className="h-sub">// direct_lines</h3>
+      <span className="section-label">Contact</span>
+      <h2 className="h-screen-title">Let&rsquo;s build something that ships</h2>
+      <p className="lede">
+        Have a workflow that agents could own? I embed with your team, build it,
+        and stay until it runs in production.
+      </p>
       <div className="grid-hair">
         {links.map((l) => (
           <a

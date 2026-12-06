@@ -6,17 +6,15 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Projects by Utham Kumar — LangGraph multi-agent test platform, context-aware RAG test generation, Java API mocking, automated quality gates, plus open-source repositories on GitHub.",
+    "Projects by Utham Kumar — LangGraph multi-agent platform, context-aware RAG agents, Java API mocking, CI/CD delivery gates, plus open-source repositories on GitHub.",
   alternates: { canonical: "/projects" },
 };
 
 export default function ProjectsPage() {
   return (
-    <Screen command="ls ./archive">
-      <h2 className="h-screen-title" style={{ marginBottom: "8px" }}>
-        Projects
-      </h2>
-      <p className="lede">Shipped platforms &amp; consulting case studies.</p>
+    <Screen label="Selected work">
+      <h2 className="h-screen-title">Projects</h2>
+      <p className="lede">Platforms shipped into production with the teams that use them.</p>
 
       <div className="card-grid">
         {projects.map((p) => (
@@ -41,7 +39,7 @@ export default function ProjectsPage() {
       </div>
 
       {/* Public repositories — every card links straight to GitHub. */}
-      <h3 className="h-sub">// open_source</h3>
+      <h3 className="h-sub">Open source</h3>
       <p className="lede lede--sub">
         Public repositories on{" "}
         <a

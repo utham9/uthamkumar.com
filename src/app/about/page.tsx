@@ -10,20 +10,18 @@ import {
 export const metadata: Metadata = {
   title: "About",
   description:
-    "About Utham Kumar N S — engineering leader with 14+ years designing scalable test-automation platforms and pioneering AI-augmented, agentic quality ecosystems.",
+    "About Utham Kumar N S — engineering leader with 14+ years embedding with business teams to ship agentic AI and LLM systems into production.",
   alternates: { canonical: "/about" },
 };
 
 export default function AboutPage() {
   return (
-    <Screen command="cat about.md">
-      <h2 className="h-screen-title" style={{ marginBottom: "24px" }}>
-        About
-      </h2>
+    <Screen label="About me">
+      <h2 className="h-screen-title">I&rsquo;m an engineer who ships.</h2>
       <p className="para">{aboutParagraphs[0]}</p>
       <p className="para para--muted">{aboutParagraphs[1]}</p>
 
-      <h3 className="h-sub">// core_competencies</h3>
+      <h3 className="h-sub">Core competencies</h3>
       <div className="grid-hair" style={{ marginBottom: "40px" }}>
         {competencies.map((c) => (
           <div className="comp-cell" key={c}>
@@ -35,7 +33,7 @@ export default function AboutPage() {
 
       <div className="about-cols">
         <div>
-          <h3 className="h-sub">// key_achievements</h3>
+          <h3 className="h-sub">Key achievements</h3>
           <div className="ach-list">
             {achievements.map((a) => (
               <div className="ach" key={a}>
@@ -45,7 +43,7 @@ export default function AboutPage() {
           </div>
         </div>
         <div>
-          <h3 className="h-sub">// education &amp; certs</h3>
+          <h3 className="h-sub">Education &amp; certifications</h3>
           <div className="edu-list">
             {education.map((e) => (
               <div className="edu-row" key={e.title}>

@@ -13,10 +13,8 @@ export const metadata: Metadata = {
 
 export default function BrainwavesPage() {
   return (
-    <Screen command="tail -f brainwaves.log">
-      <h2 className="h-screen-title" style={{ marginBottom: "8px" }}>
-        Brainwaves
-      </h2>
+    <Screen label="Writing">
+      <h2 className="h-screen-title">Brainwaves</h2>
       <p className="lede">Long-form notes on agentic quality.</p>
 
       <div className="post-list">
