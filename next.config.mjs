@@ -6,10 +6,6 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   outputFileTracingRoot: __dirname,
-  eslint: {
-    // No ESLint config is shipped with this project; skip lint during build.
-    ignoreDuringBuilds: true,
-  },
   async redirects() {
     return [
       {
